@@ -4,4 +4,7 @@
     <string name="jenis_kelamin">JENIS KELAMIN</string>
     <string name="alamat">ALAMAT</string>
     <string name="tampil">Tampilan Data</string>
+    <string name="formisian">Form Isian</string>
+    <string name="selamat_datang">Selamat Datang</string>
+    <string name="FormulirPendaftaran">Formulir Pendaftaran</string>
 </resources>
