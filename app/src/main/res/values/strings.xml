@@ -7,4 +7,9 @@
     <string name="formisian">Form Isian</string>
     <string name="selamat_datang">Selamat Datang</string>
     <string name="FormulirPendaftaran">Formulir Pendaftaran</string>
+    <string name="submit">Submit</string>
+    <string name="back">Formulir Pendaftaran</string>
+    <string name="home">Home</string>
+    <string name="nama_lengkap">NAMA LENGKAP</string>
+    <string name="nama">R. Muhammad Fakhri Wirdiyan</string>
 </resources>
