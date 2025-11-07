@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">QuestNavigasi</string>
+    <string name="NIM">20230140064</string>
+    <string name="jenis_kelamin">JENIS KELAMIN</string>
 </resources>
