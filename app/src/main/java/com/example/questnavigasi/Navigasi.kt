@@ -32,6 +32,21 @@ fun DataApp(
                     }
                 )
             }
+            composable(route = Navigasi.DataPeserta.name) {
+                TampilData(
+                    OnToFormBtnClick = {
+                        navController.popBackStack()
+                    },
+                    OnToHomeBtnClick = {
+                        navController.navigate(Navigasi.HomeScreen.name) {
+                            popUpTo(Navigasi.HomeScreen.name) {
+                                inclusive = true
+                            }
+                            launchSingleTop = true
+                        }
+                    }
+                )
+            }
         }
     }
 }
