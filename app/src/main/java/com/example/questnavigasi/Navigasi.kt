@@ -6,6 +6,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 
 enum class Navigasi {
@@ -24,7 +25,13 @@ fun DataApp(
             startDestination = Navigasi.HomeScreen.name,
             modifier = Modifier.padding(isiRuang))
         {
-            
+            composable(route = Navigasi.HomeScreen.name) {
+                Navigasi.HomeScreen(
+                    OnToFormBtnClick = {
+                        navController.navigate(Navigasi.Formulir.name)
+                    }
+                )
+            }
         }
     }
 }
