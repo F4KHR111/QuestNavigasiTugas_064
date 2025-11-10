@@ -8,6 +8,9 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.questnavigasi.view.Formulir
+import com.example.questnavigasi.view.HomeScreen
+import com.example.questnavigasi.view.TampilData
 
 enum class Navigasi {
     HomeScreen,
@@ -20,18 +23,17 @@ fun DataApp(
     navController: NavHostController = rememberNavController(),
     modifier: Modifier
 ){
-    Scaffold{ isiRuang->
+    Scaffold { isiRuang->
         NavHost(navController = navController,
             startDestination = Navigasi.HomeScreen.name,
             modifier = Modifier.padding(isiRuang))
         {
             composable(route = Navigasi.HomeScreen.name) {
-                Navigasi.HomeScreen(
+                HomeScreen(
                     OnToFormBtnClick = {
                         navController.navigate(Navigasi.Formulir.name)
                     }
-                )
-            }
+                )}
             composable(route = Navigasi.DataPeserta.name) {
                 TampilData(
                     OnToFormBtnClick = {
