@@ -21,6 +21,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.questnavigasi.R
+import com.example.questnavigasi.ui.theme.Pink80
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -53,6 +54,20 @@ fun HomeScreen(
                 modifier = Modifier
                     .height(150.dp)
                     .fillMaxWidth(0.5f)
+            )
+            Spacer(modifier = Modifier.height(24.dp))
+
+            Text(
+                text = stringResource(R.string.nama),
+                fontSize = 20.sp,
+                fontWeight = FontWeight.Bold,
+                color = Color.Red
+            )
+            Text(
+                text = stringResource(R.string.NIM),
+                fontSize = 18.sp,
+                fontWeight = FontWeight.Medium,
+                color = Color.Red
             )
         }
     }
